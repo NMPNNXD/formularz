@@ -22,7 +22,6 @@ PobierzTytul, zwraca tekst – pobiera tytuł filmu
 PobierzLiczbeWypozyczen, zwraca liczbę całkowitą – pobiera liczbę wypożyczeń filmu
 Inkrementuj, nic nie zwraca – zwiększa liczbę wypożyczeń filmu o jeden
 informacje: Klasa reprezentuje film przeznaczony do wypożyczania.
-autor: Jakub Kryszewwski
 */
 class film
 {
